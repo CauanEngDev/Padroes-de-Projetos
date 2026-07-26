@@ -1,5 +1,6 @@
 package com.cauandev;
 
+import com.cauandev.Facade.Facade;
 import com.cauandev.Singleton.SingletonEager;
 import com.cauandev.Singleton.SingletonLazy;
 import com.cauandev.Singleton.SingletonLazyHolder;
@@ -25,7 +26,7 @@ public class Main {
         System.out.println(holder);*/
 
         // Testes Relacionados ao Design Pattern Strategy
-        Behavior normal = new NormalBehavior();
+        /*Behavior normal = new NormalBehavior();
         Behavior defensive = new DefensiveBehavior();
         Behavior aggressive = new AggressiveBehavior();
 
@@ -43,6 +44,11 @@ public class Main {
 
         robot.toMove();
         robot.toMove();
-        robot.toMove();
+        robot.toMove();*/
+
+        // Testes Relacionados ao Design Pattern Facade
+
+        Facade facade = new Facade();
+        facade.migrarCliente("Meu Legal Jaqueta Filho", "47400-000");
     }
 }
