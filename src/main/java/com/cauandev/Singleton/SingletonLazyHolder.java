@@ -1,4 +1,4 @@
-package com.cauandev;
+package com.cauandev.Singleton;
 
 /**
  * Singleton com classe aninhada
